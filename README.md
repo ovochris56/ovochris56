@@ -15,6 +15,7 @@ My work centers on transforming healthcare data into clear, stakeholder-ready in
 
 ## 🚀 About Me
 
+- M.S. Applied Data Science - University of Michigan (January 2027 start)
 - 🎓 M.S. Health Informatics — Purdue University Global (4.0 GPA)
 -  🎓 B.S. Exercise Science — University of Connecticut
 -   📊 Data Analytics Boot Camp — Bryant University (Upright Education)
