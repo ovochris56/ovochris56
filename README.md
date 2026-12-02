@@ -18,11 +18,11 @@ My work centers on transforming healthcare data into clear, stakeholder-ready in
 - M.S. Applied Data Science - University of Michigan (January 2027 start)
 - 🎓 M.S. Health Informatics — Purdue University Global (4.0 GPA)
 -  🎓 B.S. Exercise Science — University of Connecticut
--   📊 Data Analytics Boot Camp — Bryant University (Upright Education)
--   📈 Microsoft Excel Associate (MO-200) Certified
--   📊 Google Data Analytics Professional Certificate
--    🏥 HIMSS 2026 Emerging Healthcare Leader Presenter
--     🌍 First-generation college graduate with Cape Verdean & Portuguese roots
+- 📊 Data Analytics Boot Camp — Bryant University (Upright Education)
+- 📈 Microsoft Excel Associate (MO-200) Certified
+- 📊 Google Data Analytics Professional Certificate
+- 🏥 HIMSS 2026 Emerging Healthcare Leader Presenter
+- 🌍 First-generation college graduate with Cape Verdean & Portuguese roots
 
 After beginning on a clinical career path, I transitioned into healthcare analytics to help organizations improve financial performance, operational efficiency, and patient access through data-driven decision-making.
 
